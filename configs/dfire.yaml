@@ -1,0 +1,9 @@
+# D-Fire (two classes). Set `path` to your local copy arranged as images/labels per split (YOLO format).
+# The image lists used in the paper are in splits/dfire/{train,val,test}.txt (file names only).
+path: datasets/D-Fire
+train: train/images
+val: val/images
+test: test/images
+
+nc: 2
+names: ['smoke', 'fire']
