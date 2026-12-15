@@ -1,5 +1,5 @@
 # WAE-YOLO: Morphology-Aware Heterogeneous Attention for Fire and Smoke Detection
-
+This repository has moved to https://github.com/CBNU-CV-Lab/WAE-YOLO.
 Official implementation of **WAE-YOLO (Wildfire-Aware Efficient YOLO)**.
 
 WAE-YOLO adds three Wildfire-Aware Attention Modules (WAAMs) to YOLOv8n: Flame WAAMs at P3/P4 and a Smoke WAAM at P5.
