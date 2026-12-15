@@ -71,6 +71,8 @@ D-Fire test set, mean ± SD over seeds 0–4:
 
 Per-seed values for all compared models, the external datasets (FASDD_UAV, Boreal Forest Fire), and background false alarms are in `results/`.
 
+Per-seed ablation results (Tables 9–12, Table A1): `results/ablation/`
+
 ## Notes
 
 - `WAAM(record_stats=False)`: the original training code stored batch-mean gate values in eval mode for analysis. This release keeps that behavior behind the `record_stats` flag (off by default). Outputs are bit-identical either way.
